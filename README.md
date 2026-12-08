@@ -12,7 +12,7 @@ This portal is a friendly first journey through **Machine Learning (ML), Neural 
 
 The whole portal is a single self-contained `index.html` page. Open it in any browser, or view it online:
 
-👉 **https://srinipusuluri.github.io/Beginner_AI_Projects_Portal/**
+👉 **https://srinipusuluri.github.io/ai-ml-llm-projects-basics/**
 
 The portal includes:
 - A searchable project library you can filter by area (ML, NN, DL, NLP, LLM)
@@ -100,7 +100,7 @@ python 01_house_price.py
 ## 🗂️ Repository structure
 
 ```
-Beginner_AI_Projects_Portal/
+ai-ml-llm-projects-basics/
 ├── index.html   # The complete portal (projects, code, setup guide, downloads)
 └── README.md
 ```
