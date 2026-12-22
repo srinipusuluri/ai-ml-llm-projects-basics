@@ -102,6 +102,9 @@ python 01_house_price.py
 ```
 ai-ml-llm-projects-basics/
 ├── index.html   # The complete portal (projects, code, setup guide, downloads)
+├── projects/
+│   └── ML/
+│       └── 01_house_price/   # Project 1 code for the YouTube video, with its own README
 └── README.md
 ```
 
