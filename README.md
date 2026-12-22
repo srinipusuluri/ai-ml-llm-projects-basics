@@ -102,11 +102,16 @@ python 01_house_price.py
 ```
 ai-ml-llm-projects-basics/
 ├── index.html   # The complete portal (projects, code, setup guide, downloads)
-├── projects/
-│   └── ML/
-│       └── 01_house_price/   # Project 1 code for the YouTube video, with its own README
+├── projects/    # One folder per project, used in the YouTube videos
+│   ├── ML/      # 01_house_price ... 05_spam_detector
+│   ├── NN/      # 06_one_neuron ... 10_activation_lab
+│   ├── DL/      # 11_first_cnn ... 15_image_augmentation
+│   ├── NLP/     # 16_clean_tokenize ... 20_simple_ner
+│   └── LLM/     # 21_first_llm_api ... 25_mini_rag
 └── README.md
 ```
+
+Each project folder has the code, a `requirements.txt` and a `README.md` with its real output.
 
 ## 👨‍🏫 About
 
